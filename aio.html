@@ -776,9 +776,10 @@ look at the output we have so far.</p>
 </div>
 </div>
 </div>
-<p>We can open it and have a look with ROOT. I recommend you **exit
-<code>eic-shell</code> and look at the file in root externally if you
-can. If you don’t have ROOT installed locally, you can use the <a href="https://eic.phy.anl.gov/geoviewer/" class="external-link">webviewer</a>, but be aware
+<p>We can open it and have a look with ROOT. I recommend you
+<strong>exit</strong> <code>eic-shell</code> and look at the file in
+root externally if you can. If you don’t have ROOT installed locally,
+you can use the <a href="https://eic.phy.anl.gov/geoviewer/" class="external-link">webviewer</a>, but be aware
 that it is more limited.</p>
 <div class="codewrapper sourceCode" id="cb8">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
@@ -1590,7 +1591,7 @@ Now, two other helper functions to add:</p>
 <h3 class="code-label">C++<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
 <pre class="sourceCode c++" tabindex="0"><code class="sourceCode cpp"><span id="cb12-1"><a href="#cb12-1" tabindex="-1" aria-label="code-block-12-1"></a><span class="co">// Get cluster 3-momentum using its position and energy</span></span>
-<span id="cb12-2"><a href="#cb12-2" tabindex="-1" aria-label="code-block-12-2"></a><span class="co">//   --&gt; Assuming interaction vetex is at origin!</span></span>
+<span id="cb12-2"><a href="#cb12-2" tabindex="-1" aria-label="code-block-12-2"></a><span class="co">//   --&gt; Assuming interaction vertex is at origin!</span></span>
 <span id="cb12-3"><a href="#cb12-3" tabindex="-1" aria-label="code-block-12-3"></a><span class="kw">auto</span> get_momentum <span class="op">=</span> <span class="op">[](</span><span class="at">const</span> ROOT<span class="op">::</span>Math<span class="op">::</span>XYZVector<span class="op">&amp;</span> position<span class="op">,</span> <span class="at">const</span> <span class="dt">double</span> energy<span class="op">)</span> <span class="op">{</span></span>
 <span id="cb12-4"><a href="#cb12-4" tabindex="-1" aria-label="code-block-12-4"></a>  <span class="cf">return</span> energy <span class="op">*</span> position<span class="op">.</span>Unit<span class="op">();</span></span>
 <span id="cb12-5"><a href="#cb12-5" tabindex="-1" aria-label="code-block-12-5"></a><span class="op">};</span></span>
@@ -1734,7 +1735,7 @@ in:</p>
 <span id="cb14-24"><a href="#cb14-24" tabindex="-1" aria-label="code-block-14-24"></a>    <span class="op">}</span></span>
 <span id="cb14-25"><a href="#cb14-25" tabindex="-1" aria-label="code-block-14-25"></a></span>
 <span id="cb14-26"><a href="#cb14-26" tabindex="-1" aria-label="code-block-14-26"></a>    <span class="at">const</span> <span class="kw">auto</span> lorentz_1 <span class="op">=</span> get_lorentz_track<span class="op">(</span>electron_1<span class="op">,</span> <span class="fl">0.000511</span><span class="op">);</span></span>
-<span id="cb14-27"><a href="#cb14-27" tabindex="-1" aria-label="code-block-14-27"></a>    <span class="at">const</span> <span class="kw">auto</span> lorentz_2 <span class="op">=</span> get_lorentz_track<span class="op">(</span>electron_1<span class="op">,</span> <span class="fl">0.000511</span><span class="op">);</span></span>
+<span id="cb14-27"><a href="#cb14-27" tabindex="-1" aria-label="code-block-14-27"></a>    <span class="at">const</span> <span class="kw">auto</span> lorentz_2 <span class="op">=</span> get_lorentz_track<span class="op">(</span>electron_2<span class="op">,</span> <span class="fl">0.000511</span><span class="op">);</span></span>
 <span id="cb14-28"><a href="#cb14-28" tabindex="-1" aria-label="code-block-14-28"></a></span>
 <span id="cb14-29"><a href="#cb14-29" tabindex="-1" aria-label="code-block-14-29"></a>    <span class="at">const</span> ROOT<span class="op">::</span>Math<span class="op">::</span>PxPyPzE4D total_mom<span class="op">(</span> <span class="co">// Sum up momentum components</span></span>
 <span id="cb14-30"><a href="#cb14-30" tabindex="-1" aria-label="code-block-14-30"></a>      lorentz_1<span class="op">.</span>Px<span class="op">()</span> <span class="op">+</span> lorentz_2<span class="op">.</span>Px<span class="op">(),</span></span>
