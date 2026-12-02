@@ -223,6 +223,16 @@ Add and fill the following histograms to the code:
 **Hint** - Think carefully about the number of bins and the binning range of these new histograms
 :::::::::::::::::::::::::::::::::
 
+:::::::::::::::::::::::::::::::::::::::::::::::::: callout
+
+### Checkpoint Scripts
+
+The github repository for this tutorial has "checkpoint" versions of the script which include all of our copy/paste codeblocks in the correct place **up to the point at which a challenge begins**.
+
+See the [Checkpoint scripts here][https://github.com/eic/eic_france_tutorial_2026/tree/main/_extras].
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
 ### Beam Particles
 
 Our MCParticles collection contains everything we fed into our simulation from our generated events. This *includes* the incoming electron and ion beam. We can easily identify these particles by using the `GeneratorStatus` value of our particles.
