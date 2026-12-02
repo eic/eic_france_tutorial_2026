@@ -58,7 +58,18 @@ Before we run anything, we'll make a directory to run in to keep things neat:
 mkdir EIC_France_Simulations && cd EIC_France_Simulations
 ```
 
-Copy your generated event file from earlier into this directory too. We're now ready to simulate! 
+Copy your generated event file from earlier into this directory too. We're now ready to simulate!
+
+
+::::::::::::::::::::::::::::::::::::: callout
+### File Naming
+
+In the next section, we'll be running the simulation on our output file from earlier. The example commands assume this is just called `Input.hepmc`.
+
+If your file is named something else, either rename it or modify the commands below to point to the correct file.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
 
 ## Running Simulations
 
@@ -90,14 +101,14 @@ there's lots of options! We'll narrow down to a few:
   - The file path for the input `.hepmc` file (or files)
 - `--outputFile`
   - The file path to output to
-- `vX`
+- `-vX`
   - The verbosity level of the output to screen. X is a number between 1 and 7 corresponding to VERBOSE,DEBUG,INFO,WARNING,ERROR,FATAL,ALWAYS
   - E.g. `-v5` would select `ERROR` - We'll print errors.
  
 We will try running a short simulation on the events we generated earlier:
 
 ```bash
-npsim --compactFile $DETECTOR_PATH/epic_craterlake_10x100.xml --numberOfEvents 10 --inputFiles Input.hepmc --outputFile Test_10_Events.edm4hep.root
+npsim --compactFile $DETECTOR_PATH/epic_craterlake_9x130.xml --numberOfEvents 10 --inputFiles Input.hepmc --outputFile Test_10_Events.edm4hep.root
 ```
 
 This should start running, there'll be a large info dump to screen with various configuration info loading in. It should not take too long to process.
@@ -110,7 +121,7 @@ Once it's done, let's have a quick look at the file.
 For our next step, we'll want a larger file, I suggest opening a new terminal tab/window and running this simulation in the background as we look at the output we have so far.
 
 ```bash
-npsim --compactFile $DETECTOR_PATH/epic_craterlake_10x100.xml --numberOfEvents 1000 --inputFiles Input.hepmc --outputFile 1000_Events.edm4hep.root
+npsim --compactFile $DETECTOR_PATH/epic_craterlake_9x130.xml --numberOfEvents 1000 --inputFiles Input.hepmc --outputFile 1000_Events.edm4hep.root
 ```
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
