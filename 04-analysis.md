@@ -317,7 +317,7 @@ Add these in the same place as the existing getter for MCParticles. Now, two oth
 
 ```C++
 // Get cluster 3-momentum using its position and energy
-//   --> Assuming interaction vetex is at origin!
+//   --> Assuming interaction vertex is at origin!
 auto get_momentum = [](const ROOT::Math::XYZVector& position, const double energy) {
   return energy * position.Unit();
 };
@@ -434,7 +434,7 @@ for (const auto& electron_1 : rec_electrons) {
     }
 
     const auto lorentz_1 = get_lorentz_track(electron_1, 0.000511);
-    const auto lorentz_2 = get_lorentz_track(electron_1, 0.000511);
+    const auto lorentz_2 = get_lorentz_track(electron_2, 0.000511);
 
     const ROOT::Math::PxPyPzE4D total_mom( // Sum up momentum components
       lorentz_1.Px() + lorentz_2.Px(),
