@@ -1,5 +1,5 @@
 ---
-title: "Reconstructing our Simulated Output"
+title: "Reconstructing Simulated Output"
 teaching: 15
 exercises: 15
 ---
