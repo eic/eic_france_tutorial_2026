@@ -229,7 +229,7 @@ Add and fill the following histograms to the code:
 
 The github repository for this tutorial has "checkpoint" versions of the script which include all of our copy/paste codeblocks in the correct place **up to the point at which a challenge begins**.
 
-See the [Checkpoint scripts here][https://github.com/eic/eic_france_tutorial_2026/tree/main/_extras].
+See the [Checkpoint scripts here](https://github.com/eic/eic_france_tutorial_2026/tree/main/_extras).
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
