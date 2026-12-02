@@ -126,7 +126,7 @@ npsim --compactFile $DETECTOR_PATH/epic_craterlake_9x130.xml --numberOfEvents 10
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-We can open it and have a look with ROOT. I recommend you **exit `eic-shell` and look at the file in root externally if you can. If you don't have ROOT installed locally, you can use the [webviewer](https://eic.phy.anl.gov/geoviewer/), but be aware that it is more limited.
+We can open it and have a look with ROOT. I recommend you **exit** `eic-shell` and look at the file in root externally if you can. If you don't have ROOT installed locally, you can use the [webviewer](https://eic.phy.anl.gov/geoviewer/), but be aware that it is more limited.
 
 ```bash
 root Test_10_Events.edm4hep.root
